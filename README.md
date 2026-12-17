@@ -28,10 +28,10 @@ Next.js · TypeScript · Fastify · Prisma · SQLite · Claude Agent SDK
       <p><sub>SvelteKit · TypeScript · Convex · Resend</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://jesusvelaz.github.io/yomilearn-showcase/"><img src="assets/shadowbot-card.png" alt="ShadowBot site: the SH4D0W title over a pixel-art city at night, with a Watch latest fight button" /></a>
+      <a href="https://jesusvelaz.github.io/ShadowBot-Showcase/"><img src="assets/shadowbot-card.png" alt="ShadowBot site: the SH4D0W title over a pixel-art city at night, with a Watch latest fight button" /></a>
       <h3>ShadowBot</h3>
       <p>A self-learning AI opponent for the fighting game <i>Your Only Move Is HUSTLE</i>. It practices against copies of itself, and a new version only takes over after beating the current one. Every generation's fights are filmed in the real game.</p>
-      <p><a href="https://jesusvelaz.github.io/yomilearn-showcase/">Watch it fight</a> · <a href="https://jesusvelaz.github.io/yomilearn-showcase/how-it-works.html">How it works</a></p>
+      <p><a href="https://jesusvelaz.github.io/ShadowBot-Showcase/">Watch it fight</a> · <a href="https://jesusvelaz.github.io/ShadowBot-Showcase/how-it-works.html">How it works</a></p>
       <p><sub>Python · NumPy · Rust · JavaScript</sub></p>
     </td>
   </tr>
